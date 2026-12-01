@@ -20,3 +20,34 @@ if "BEZ_TASOWANIA" not in os.environ:
 revealed = [False] * len(cards)
 
 # TODO: Twój kod poniżej
+
+moves = 0
+
+while False in revealed:
+    # 1. Budowanie i wypisanie aktualnego stanu stołu
+    board = []
+    for i in range(len(cards)):
+        if revealed[i]:
+            board.append(cards[i])
+        else:
+            board.append("?")
+    print(" ".join(board))
+
+    # 2. Wczytanie ruchu gracza
+    parts = input().split()
+    a = int(parts[0])
+    b = int(parts[1])
+
+    # 3. Sprawdzenie ruchu
+    if a == b:
+        print("Podaj dwie różne karty")
+    else:
+        moves += 1
+        if cards[a] == cards[b]:
+            revealed[a] = True
+            revealed[b] = True
+            print("Para!")
+        else:
+            print("Pudło")
+
+print(f"Koniec gry w {moves} ruchach")
