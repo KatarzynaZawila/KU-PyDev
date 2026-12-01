@@ -40,6 +40,8 @@ algorytmy oraz dobre praktyki i standardy pisania kodu.
 Jeśli nie zaznaczono inaczej: wtorek 08:30–11:45, sala A/121. 🤖 – zajęcia z blokiem pracy z AI.
 Materiały do każdych zajęć: folder labu (README z zadaniami, `slajdy.md` / `slajdy.pdf`, pliki zadań, testy).
 
+**Dla chętnych:** [Droga do certyfikatu Python Developer Associate](certyfikat/slajdy.pdf) – slajdy z tematami spoza labów (OOP, pandas, wiersz poleceń Linux, dekoratory, wyrażenia regularne) i planem nauki na DataCamp.
+
 ## Struktura labu
 
 ```
