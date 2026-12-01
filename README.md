@@ -23,19 +23,19 @@ algorytmy oraz dobre praktyki i standardy pisania kodu.
 | [02](lab02_zmienne_typy/) | wt 13.10.2026 | Zmienne, typy danych, operacje arytmetyczne |
 | [03](lab03_warunki/) | wt 20.10.2026 | Instrukcje warunkowe |
 | [04](lab04_petle/) | wt 03.11.2026 | Pętle |
-| [05](lab05_listy_krotki/) | wt 24.11.2026 | Listy i krotki |
-| [06](lab06_slowniki_zbiory/) | wt 01.12.2026 | Słowniki i zbiory |
-| [07](lab07_funkcje/) | **śr 02.12.2026, 14:00–17:15, A/136** | Funkcje 🤖 |
-| [08](lab09_pliki/) | wt 08.12.2026 | Praca z plikami |
-| [09](lab10_moduly_pakiety/) | wt 15.12.2026 | Moduły i pakiety |
-| [10](lab11_daty_math/) | **śr 16.12.2026, 14:00–17:15** | Biblioteka standardowa: daty, czas, math |
+| [05](lab05_listy_krotki/) | wt 01.12.2026 | Listy i krotki |
+| [06](lab06_slowniki_zbiory/) | **śr 02.12.2026, 14:00–17:15, A/136** | Słowniki i zbiory |
+| [07](lab07_funkcje/) | wt 08.12.2026 | Funkcje 🤖 |
+| [08](lab09_pliki/) | wt 15.12.2026 | Praca z plikami |
+| [09](lab10_moduly_pakiety/) | **śr 16.12.2026, 14:00–17:15** | Moduły i pakiety (razem z labem 10) |
+| [10](lab11_daty_math/) | **śr 16.12.2026, 14:00–17:15** | Biblioteka standardowa: daty, czas, math (razem z labem 09) |
 | [11](lab12_wyjatki/) | wt 22.12.2026 | Obsługa wyjątków |
 | [12](lab08_kolokwium1/) | **pt 08.01.2027, 14:00–17:15, A/124** | **Kolokwium I** |
 | [13](lab13_sortowanie/) | wt 12.01.2027 | Sortowanie, wyszukiwanie, notacja Big O 🤖 |
 | [14](lab14_testy_tdd/) | wt 19.01.2027, **A/111** | Testy jednostkowe i TDD 🤖 |
 | [15](lab15_kolokwium2/) | wt 26.01.2027, **A/111** | **Kolokwium II** |
 
-> 📅 **Zmiana harmonogramu:** zajęcia z 27.10 przeniesiono na środę 16.12, 14:00–17:15 (sala – informacja na Teams). Laby 04–10 przesunęły się o jedne zajęcia.
+> 📅 **Zmiany harmonogramu:** zajęcia z 27.10 przeniesiono na środę 16.12, 14:00–17:15 (sala – informacja na Teams). Zajęcia 24.11 się nie odbyły: Lab 05 jest 01.12, Lab 06 w środę 02.12 (14:00–17:15, A/136), kolejne laby są o jedne zajęcia później, a laby 09 i 10 odbywają się razem w środę 16.12. Kolokwium I bez zmian: piątek 08.01.2027.
 
 Jeśli nie zaznaczono inaczej: wtorek 08:30–11:45, sala A/121. 🤖 – zajęcia z blokiem pracy z AI.
 Materiały do każdych zajęć: folder labu (README z zadaniami, `slajdy.md` / `slajdy.pdf`, pliki zadań, testy).

@@ -1,6 +1,6 @@
 # Lab 11 – Biblioteka standardowa: daty, czas, matematyka
 
-📅 **środa 16.12.2026, 14:00–17:15** · 📍 sala – informacja na Teams · ⏱ 4 h
+📅 **środa 16.12.2026, 14:00–17:15** · 📍 sala – informacja na Teams · ⏱ 4 h razem z [lab10_moduly_pakiety](../lab10_moduly_pakiety/)
 **Sylabus:** treść nr 22 · **Efekty:** U1, U2, KS1 · **Slajdy:** [slajdy.md](slajdy.md)
 
 ## Cel zajęć

@@ -1,6 +1,6 @@
 # Lab 06 – Struktury danych II: słowniki i zbiory
 
-📅 wtorek 01.12.2026, 08:30–11:45 · 📍 sala A/121 · ⏱ 4 h
+📅 **środa 02.12.2026, 14:00–17:15** · 📍 **sala A/136** · ⏱ 4 h
 **Sylabus:** treść nr 12 · **Efekty:** U1, U3, KS1 · **Slajdy:** [slajdy.md](slajdy.md)
 
 ## Cel zajęć
@@ -40,9 +40,9 @@ python -m unittest discover -s tests -v
 
 ## Oddanie
 
-Do **11:45**: `git add lab06_slowniki_zbiory`, `git commit -m "Lab 06"`, `git push`.
+Do **17:15**: `git add lab06_slowniki_zbiory`, `git commit -m "Lab 06"`, `git push`.
 
-> ⏰ **Punkt za aktywność tylko za push przed 11:45** – liczy się godzina na GitHubie (zakładka Actions), nie data commita. Po zajęciach, nawet minutę później, punktu już nie ma. Nieobecność = brak punktu. Wymagane: wszystkie testy ★ zielone. [Zasady](../README.md#punkty-za-aktywność--tylko-za-pracę-na-zajęciach)
+> ⏰ **Punkt za aktywność tylko za push przed 17:15** – liczy się godzina na GitHubie (zakładka Actions), nie data commita. Po zajęciach, nawet minutę później, punktu już nie ma. Nieobecność = brak punktu. Wymagane: wszystkie testy ★ zielone. [Zasady](../README.md#punkty-za-aktywność--tylko-za-pracę-na-zajęciach)
 
 > 📝 **Kolokwium I – piątek 08.01.2027, 14:00–17:15, sala A/124.** Szczegóły w [lab08_kolokwium1](../lab08_kolokwium1/).
 

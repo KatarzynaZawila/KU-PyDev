@@ -1,6 +1,6 @@
 # Lab 09 – Praca z plikami
 
-📅 wtorek 08.12.2026, 08:30–11:45 · 📍 sala A/121 · ⏱ 4 h
+📅 wtorek 15.12.2026, 08:30–11:45 · 📍 sala A/121 · ⏱ 4 h
 **Sylabus:** treść nr 18 · **Efekty:** U1, U2, KS1 · **Slajdy:** [slajdy.md](slajdy.md)
 
 ## Cel zajęć

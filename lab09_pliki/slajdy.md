@@ -3,12 +3,12 @@ marp: true
 theme: warsawiq
 paginate: true
 header: "Podstawy programowania w języku Python I · Lab 09"
-footer: "dr inż. Karol Chlasta · WarsawIQ · Akademia Leona Koźmińskiego · 08.12.2026"
+footer: "dr inż. Karol Chlasta · WarsawIQ · Akademia Leona Koźmińskiego · 15.12.2026"
 ---
 
 <!-- _class: tytul -->
 
-<p class="eyebrow">Akademia Leona Koźmińskiego · Informatyka, I rok · 08.12.2026</p>
+<p class="eyebrow">Akademia Leona Koźmińskiego · Informatyka, I rok · 15.12.2026</p>
 
 # Lab 09
 ## Praca z plikami
@@ -227,4 +227,4 @@ git push
 - M. Dawson, *Python dla każdego*, Helion 2015 – rozdz. 7
 - Dokumentacja: *Reading and Writing Files* (*docs.python.org/3/tutorial/inputoutput.html*), moduły `json`, `pickle`, `pathlib`
 
-**Następny lab (15.12):** moduły i pakiety
+**Następne zajęcia (środa 16.12, 14:00–17:15):** moduły i pakiety oraz daty, czas i matematyka
