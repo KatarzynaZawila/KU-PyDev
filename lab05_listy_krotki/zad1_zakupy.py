@@ -17,7 +17,6 @@ shopping = []
 
 # TODO: Twój kod poniżej
 
-shopping = []
 
 while True:
     line = input()

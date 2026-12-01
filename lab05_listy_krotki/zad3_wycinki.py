@@ -24,7 +24,6 @@ for x in parts:
     numbers.append(int(x))
 
 print(f"Pierwsze 3: {numbers[:3]}")
-
 print(f"Ostatnie 3: {numbers[-3:]}")
 print(f"Co drugi: {numbers[::2]}")
 print(f"Odwrócona: {numbers[::-1]}")

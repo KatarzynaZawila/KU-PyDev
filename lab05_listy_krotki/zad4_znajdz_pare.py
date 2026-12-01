@@ -24,7 +24,7 @@ revealed = [False] * len(cards)
 moves = 0
 
 while False in revealed:
-    # 1. Budowanie i wypisanie aktualnego stanu stołu
+    
     board = []
     for i in range(len(cards)):
         if revealed[i]:
@@ -33,12 +33,12 @@ while False in revealed:
             board.append("?")
     print(" ".join(board))
 
-    # 2. Wczytanie ruchu gracza
+    
     parts = input().split()
     a = int(parts[0])
     b = int(parts[1])
 
-    # 3. Sprawdzenie ruchu
+    
     if a == b:
         print("Podaj dwie różne karty")
     else:
@@ -49,5 +49,7 @@ while False in revealed:
             print("Para!")
         else:
             print("Pudło")
+
+
 
 print(f"Koniec gry w {moves} ruchach")

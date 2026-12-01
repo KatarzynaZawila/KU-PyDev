@@ -28,6 +28,7 @@ reservations = []
 while True:
     line = input()
     parts = line.split()
+
     command = parts[0]
 
     if command == "rezerwuj":
@@ -60,6 +61,7 @@ while True:
         total_seats = ROWS * SEATS_PER_ROW
         free_seats = total_seats - len(reservations)
         print(f"Wolne miejsca: {free_seats}")
+
 
     elif command == "koniec":
         break
