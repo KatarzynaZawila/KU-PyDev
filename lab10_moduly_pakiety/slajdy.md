@@ -3,12 +3,12 @@ marp: true
 theme: warsawiq
 paginate: true
 header: "Podstawy programowania w języku Python I · Lab 10"
-footer: "dr inż. Karol Chlasta · WarsawIQ · Akademia Leona Koźmińskiego · 15.12.2026"
+footer: "dr inż. Karol Chlasta · WarsawIQ · Akademia Leona Koźmińskiego · 16.12.2026"
 ---
 
 <!-- _class: tytul -->
 
-<p class="eyebrow">Akademia Leona Koźmińskiego · Informatyka, I rok · 15.12.2026</p>
+<p class="eyebrow">Akademia Leona Koźmińskiego · Informatyka, I rok · 16.12.2026</p>
 
 # Lab 10
 ## Moduły i pakiety
@@ -216,7 +216,8 @@ git commit -m "Lab 10"
 git push
 ```
 
-- Punkt aktywności: **obecność + wszystkie testy ★ zielone + push na GitHub przed 11:45**
+- Dziś wyjątkowo **środa 14:00–17:15** i dwa laby: moduły i pakiety oraz daty, czas i matematyka
+- Punkt aktywności: **obecność + wszystkie testy ★ zielone + push na GitHub przed 17:15**
 - `.venv` zostaje na Twoim dysku – do repo idzie tylko `requirements.txt`
 
 ---
@@ -228,4 +229,4 @@ git push
 - Dokumentacja: *Modules*, *Virtual Environments and Packages*
 - *Python Packaging User Guide* (*packaging.python.org*)
 
-**Następne zajęcia (środa 16.12, 14:00–17:15):** daty, czas i matematyka
+**Dziś w drugiej części:** daty, czas i matematyka (`lab11_daty_math`)
