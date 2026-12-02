@@ -13,3 +13,14 @@
 #     (lambda dokładnie poznasz w labie 07 – na razie potraktuj ją jak przepis)
 
 # TODO: Twój kod poniżej
+
+slowa = input().split()
+
+counts = {}
+for s in slowa:
+    counts[s] = counts.get(s, 0) + 1
+
+posortowane = sorted(counts.items(), key=lambda pair: pair[1], reverse=True)
+
+for slowo, ile in posortowane:
+    print(f"{slowo}: {ile}")
