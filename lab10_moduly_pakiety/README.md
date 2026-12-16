@@ -1,6 +1,6 @@
 # Lab 10 – Moduły i pakiety
 
-📅 **środa 16.12.2026, 14:00–17:15** · 📍 sala – informacja na Teams · ⏱ 4 h razem z [lab11_daty_math](../lab11_daty_math/)
+📅 **środa 16.12.2026, 14:00–17:15** · 📍 sala – informacja na Teams · ⏱ 4 h
 **Sylabus:** treść nr 20 · **Efekty:** U1, U2, KS1 · **Slajdy:** [slajdy.md](slajdy.md)
 
 ## Cel zajęć
