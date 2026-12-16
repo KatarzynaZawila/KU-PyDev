@@ -14,4 +14,18 @@ def sum_numbers(path):
         except ValueError:
             skipped += 1
     """
-    raise NotImplementedError
+    total = 0.0
+    skipped = 0
+
+    with open(path, "r", encoding="utf-8") as plik:
+        for line in plik:
+            line = line.strip()
+            if line == "":
+                continue
+            try:
+                value = float(line)
+                total += value
+            except ValueError:
+                skipped += 1
+
+    return (total, skipped)
