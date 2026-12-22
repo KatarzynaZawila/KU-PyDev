@@ -7,7 +7,7 @@ import math
 
 def mean(values):
     """Średnia arytmetyczna."""
-    raise NotImplementedError
+    return sum(values) / len(values)
 
 
 def median(values):
@@ -15,9 +15,18 @@ def median(values):
 
     NIE zmieniaj listy wejściowej (użyj sorted, nie sort).
     """
-    raise NotImplementedError
+    data = sorted(values)
+    n = len(data)
+    mid = n // 2
+    if n % 2 == 1:
+        return data[mid]
+    else:
+        return (data[mid - 1] + data[mid]) / 2
 
 
 def std_dev(values):
     """Odchylenie standardowe z PRÓBY:  sqrt( Σ(x - średnia)² / (n - 1) ).  Użyj math.sqrt."""
-    raise NotImplementedError
+    avg = mean(values)
+    n = len(values)
+    total = sum((x - avg) ** 2 for x in values)
+    return math.sqrt(total / (n - 1))
