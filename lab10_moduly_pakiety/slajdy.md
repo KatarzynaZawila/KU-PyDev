@@ -216,7 +216,7 @@ git commit -m "Lab 10"
 git push
 ```
 
-- Dziś wyjątkowo **środa 14:00–17:15** i dwa laby: moduły i pakiety oraz daty, czas i matematyka
+- Dziś wyjątkowo **środa 14:00–17:15**
 - Punkt aktywności: **obecność + wszystkie testy ★ zielone + push na GitHub przed 17:15**
 - `.venv` zostaje na Twoim dysku – do repo idzie tylko `requirements.txt`
 
@@ -229,4 +229,4 @@ git push
 - Dokumentacja: *Modules*, *Virtual Environments and Packages*
 - *Python Packaging User Guide* (*packaging.python.org*)
 
-**Dziś w drugiej części:** daty, czas i matematyka (`lab11_daty_math`)
+**Następne zajęcia (wtorek 22.12, 08:30–11:45):** daty, czas i matematyka oraz obsługa wyjątków

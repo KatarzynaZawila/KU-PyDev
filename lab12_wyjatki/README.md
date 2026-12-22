@@ -1,6 +1,6 @@
 # Lab 12 – Obsługa wyjątków
 
-📅 wtorek 22.12.2026, 08:30–11:45 · 📍 sala A/121 · ⏱ 4 h
+📅 wtorek 22.12.2026, 08:30–11:45 · 📍 sala A/121 · ⏱ 4 h razem z [lab11_daty_math](../lab11_daty_math/)
 **Sylabus:** treść nr 24 · **Efekty:** U1, KS1 · **Slajdy:** [slajdy.md](slajdy.md)
 
 ## Cel zajęć
