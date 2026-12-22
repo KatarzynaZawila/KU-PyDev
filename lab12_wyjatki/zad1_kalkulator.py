@@ -16,7 +16,29 @@ def calculate(a_text, op, b_text):
 
     Wskazówka: jeden blok try i kilka klauzul except.
     """
-    raise NotImplementedError
+    
+    try:
+        a = float(a_text)
+        b = float(b_text)
+
+        if op == "+":
+            return str(a + b)
+        elif op == "-":
+            return str(a - b)
+        elif op == "*":
+            return str(a * b)
+        elif op == "/":
+            return str(a / b)
+        elif op == "**":
+            return str(a ** b)
+        else:
+            return "Błąd: nieznany operator"
+    except ZeroDivisionError:
+        return "Błąd: dzielenie przez zero"
+    except ValueError:
+        return "Błąd: to nie jest liczba"
+    except OverflowError:
+        return "Błąd: wynik za duży"
 
 
 if __name__ == "__main__":
